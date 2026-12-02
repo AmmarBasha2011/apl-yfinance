@@ -1,0 +1,20 @@
+{
+  "name": "yfinance",
+  "package": "yfinance",
+  "version": "1.0.0",
+  "title": "مكتبة yfinance — بيانات الأسهم من ياهو للغة APL",
+  "description": "بيانات الأسهم من ياهو. كلمات عربية للغة APL تلف حزمة yfinance.",
+  "entry": "yfinance_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "yfinance"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "yfinance"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-yfinance"
+}
